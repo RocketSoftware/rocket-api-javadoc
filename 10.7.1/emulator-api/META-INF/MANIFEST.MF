@@ -1,0 +1,11 @@
+Manifest-Version: 1.0
+Created-By: Maven Javadoc Plugin 3.12.0
+Build-Jdk-Spec: 17
+Implementation-Version: 8.18.14
+RocketSoftware-BuildNumber: 22
+RocketSoftware-Component: JavaDoc
+RocketSoftware-Product: Common Java Libraries 2
+RocketSoftware-Revision: 38b003f3f60dccb37b9668078a3546177a47739a
+RocketSoftware-Timestamp: 2026-11-17 14:12
+RocketSoftware-Version: 8.18.14
+
